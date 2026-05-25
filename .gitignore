@@ -1,0 +1,19 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos gerados na execução
+resultados.txt
+relatorio_*.txt
+grafico_*.png
+academico.db
+relatorio_hospital.txt
+
+# Claude Code
+.claude/
